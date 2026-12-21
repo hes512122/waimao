@@ -14,6 +14,7 @@
 - [EasyBoss ERP](https://www.easyboss.com/): 免费支持Shopee、Lazada等东南亚平台的精细化运营。
 - [店小秘ERP](https://www.dianxiaomi.com/): 超120万跨境卖家的首选工具，支持速卖通、Shopee等平台。
 - [客优云ERP](https://www.keyouyun.com/): 支持30+跨境平台和100+物流的免费跨境ERP。
+- [ReMynd](https://remyndai.com): macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ---
 
